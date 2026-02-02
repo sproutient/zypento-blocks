@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "zypento-blocks/table-of-contents",
+	"version": "0.1.0",
+	"title": "Custom Table of Contents",
+	"category": "widgets",
+	"icon": "smiley",
+	"description": "Custom Table of Contents.",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "zypento-blocks",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css",
+	"viewScript": "file:./view.js",
+	"attributes": {
+		"customHeading": {
+			"type": "string",
+			"default": "Table of Contents"
+		},
+		"elementIdentifier": {
+			"type": "string",
+			"default": ".wp-block-post-content"
+		}
+	}
+}

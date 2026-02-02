@@ -1,0 +1,57 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-create-block-todo-list {
+	background-color: #21759b;
+	color: #fff;
+	padding: 2px;
+}
+.wp-block-zypento-blocks-table-of-contents{
+    position: sticky;
+    z-index: 99;
+    top:20px;
+    display:none;
+    @media screen and (min-width : 601px) {
+        display: block;
+    }
+}
+.zypento-blocks-toc p{
+    margin:0;
+}
+.zypento-blocks-toc-heading{
+    padding: 0.7em 0;
+    font-weight: 500;
+    color: var(--wp--preset--color--contrast);
+    & a{
+        color: var(--wp--preset--color--contrast);
+        text-decoration: none;
+        text-transform: capitalize;
+        font-size: var(--wp--preset--font-size--normal);
+        display: inline-block;
+        &[data-active="yes"]{
+            border-bottom: 1px solid var(--wp--preset--color--contrast);
+            font-weight: 700;
+        }
+    }
+}
+.zypento-blocks-toc-sub-heading{
+    padding: 0.5em 0 0.5em 1.2em;
+    font-weight: 400;
+    border-left: 1px solid var(--wp--preset--color--contrast-3);
+    color: var(--wp--preset--color--contrast);
+    & a{
+        color: var(--wp--preset--color--contrast);
+        text-decoration: none;
+        text-transform: capitalize;
+        font-size: var(--wp--preset--font-size--small);
+        display: inline-block;
+        &[data-active="yes"]{
+            border-bottom: 1px solid var(--wp--preset--color--contrast);
+            font-weight: 700;
+        }
+    }  
+}
